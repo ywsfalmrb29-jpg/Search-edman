@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#070b10">
+<title>Edman — مكتبة المعرفة: كتب · مقالات · كورسات · فيديو تعليمي</title>
+<meta name="description" content="Edman — محرّك بحث للمعرفة: كتب من مكتبات مفتوحة، مقالات من ويكيبيديا، كورسات وفيديوهات تعليمية، صوتيات ومحاضرات — كله في مكان واحد وبالعربي.">
+<meta property="og:title" content="Edman — مكتبة المعرفة">
+<meta property="og:description" content="كتب · مقالات · كورسات · فيديو تعليمي · صوتيات — بحث واحد، نتايج من مصادر موثوقة.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="dns-prefetch" href="//ar.wikipedia.org">
+<link rel="dns-prefetch" href="//openlibrary.org">
+<link rel="dns-prefetch" href="//archive.org">
+<link rel="dns-prefetch" href="//i.ytimg.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/home.css?v=3">
+<link rel="stylesheet" href="css/edman-v9.css?v=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%233ddc97'/%3E%3Cpath d='M30 28h20a12 12 0 0 1 12 12v34H42a12 12 0 0 1-12-12z' fill='none' stroke='%23041a10' stroke-width='7'/%3E%3Cpath d='M70 28v46' stroke='%23041a10' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<div class="bg" aria-hidden="true"></div>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="./">
+      <span class="logo">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M30 28h20a12 12 0 0 1 12 12v34H42a12 12 0 0 1-12-12z" fill="none" stroke="currentColor" stroke-width="8" stroke-linejoin="round"/><path d="M70 28v46" stroke="currentColor" stroke-width="8" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand-txt"><b>Edman</b><small>مكتبة المعرفة</small></span>
+    </a>
+
+    <nav class="topnav">
+      <a href="#q=%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA&t=books">كتب</a>
+      <a href="#q=%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A&t=articles">مقالات</a>
+      <a href="#q=%D8%A7%D9%84%D8%A8%D8%B1%D9%85%D8%AC%D8%A9&t=video">فيديو</a>
+      <a href="#q=%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE&t=audio">صوتيات</a>
+      <a href="#q=%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85&t=platforms">منصات</a>
+    </nav>
+
+    <div class="top-actions">
+      <button id="lockBtn" class="lock-btn" type="button" title="الخصوصية" aria-label="الخصوصية">🔒</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <h1>اتعلّم أي حاجة… <span class="grad">من مكان واحد</span></h1>
+    <p class="sub">كتب من مكتبات مفتوحة · مقالات ومراجع · كورسات وفيديوهات تعليمية · محاضرات صوتية · <b>قارئ أي رابط</b> · <b>بحث GitHub</b> — بحث واحد بيرجّعلك نتايج من مصادر موثوقة، كلها محتوى عام ومحترم.</p>
+
+    <div class="badge-row">
+      <span class="mini-badge">📚 +٤٠ مليون كتاب</span>
+      <span class="mini-badge">🎬 فيديو تعليمي</span>
+      <span class="mini-badge">🌍 عربي وإنجليزي</span>
+      <span class="mini-badge">🔐 حساب سريع</span>
+    </div>
+
+    <form id="searchForm" class="searchbox" autocomplete="off">
+      <div class="search-row">
+        <span class="s-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        </span>
+        <input id="q" type="search" placeholder="دوّر على كتاب، موضوع، كورس… مثال: الفيزياء الحديثة، تعلم البرمجة، تاريخ الأندلس" aria-label="بحث">
+        <button id="clearBtn" class="clear-btn" type="button" hidden aria-label="مسح">✕</button>
+        <button class="go-btn" type="submit">
+          <span>دوّر</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l7 6-7 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+
+      <div class="tabs" id="tabs" role="tablist">
+        <button class="tab active" data-type="all" type="button">كل حاجة</button>
+        <button class="tab" data-type="books" type="button">📚 كتب</button>
+        <button class="tab" data-type="articles" type="button">📄 مقالات</button>
+        <button class="tab" data-type="video" type="button">🎬 فيديو تعليمي</button>
+        <button class="tab" data-type="audio" type="button">🎧 صوتيات</button>
+        <button class="tab" data-type="platforms" type="button">🌐 منصات</button>
+      </div>
+    </form>
+
+    <div class="chips">
+      <button class="chip" type="button" data-q="الرياضيات">📐 الرياضيات</button>
+      <button class="chip" type="button" data-q="الفيزياء">⚛️ الفيزياء</button>
+      <button class="chip" type="button" data-q="تعلم البرمجة python">💻 البرمجة</button>
+      <button class="chip" type="button" data-q="تعلم اللغة الإنجليزية">🗣️ الإنجليزية</button>
+      <button class="chip" type="button" data-q="الذكاء الاصطناعي">🤖 الذكاء الاصطناعي</button>
+      <button class="chip" type="button" data-q="تاريخ الأندلس">🏛️ تاريخ</button>
+      <button class="chip" type="button" data-q="الطبخ المصري">🍲 الطبخ</button>
+      <button class="chip" type="button" data-q="التصوير الفوتوغرافي">📷 التصوير</button>
+    </div>
+  </section>
+
+  <div id="statusBar" class="statusbar" hidden>
+    <span class="spinner" aria-hidden="true"></span>
+    <span id="statusText">بدوّر…</span>
+    <div class="src-chips" id="srcChips"></div>
+  </div>
+
+  <section class="topics" id="topics">
+    <button class="topic" type="button" data-q="الرياضيات للمرحلة الثانوية">
+      <div class="ti">📐</div><div class="tn">رياضيات</div><div class="td">جبر · هندسة · تفاضل</div>
+    </button>
+    <button class="topic" type="button" data-q="الفيزياء الحديثة">
+      <div class="ti">⚛️</div><div class="tn">فيزياء</div><div class="td">ميكانيكا · كم · فلك</div>
+    </button>
+    <button class="topic" type="button" data-q="learn python programming">
+      <div class="ti">💻</div><div class="tn">برمجة</div><div class="td">Python · Web · تطبيقات</div>
+    </button>
+    <button class="topic" type="button" data-q="الذكاء الاصطناعي وتعلم الآلة">
+      <div class="ti">🤖</div><div class="tn">ذكاء اصطناعي</div><div class="td">ML · LLM · رؤية حاسوبية</div>
+    </button>
+    <button class="topic" type="button" data-q="تعلم اللغة الإنجليزية للمبتدئين">
+      <div class="ti">🗣️</div><div class="tn">لغات</div><div class="td">إنجليزي · فرنسي · ألماني</div>
+    </button>
+    <button class="topic" type="button" data-q="تاريخ الحضارة الإسلامية">
+      <div class="ti">🏛️</div><div class="tn">تاريخ</div><div class="td">حضارات · أحداث · شخصيات</div>
+    </button>
+    <button class="topic" type="button" data-q="أساسيات علم النفس">
+      <div class="ti">🧠</div><div class="tn">علم النفس</div><div class="td">سلوك · إدراك · تطور</div>
+    </button>
+    <button class="topic" type="button" data-q="مبادئ الاقتصاد والاستثمار">
+      <div class="ti">📈</div><div class="tn">اقتصاد</div><div class="td">أسواق · تمويل · إدارة</div>
+    </button>
+  </section>
+
+  <section id="results" class="results"></section>
+
+  <section id="platformsPanel" hidden>
+    <div class="sec-head">
+      <h2>منصات تعلّم موثوقة</h2>
+      <p>اضغط على أي منصة — تفتحلك نتايج البحث عن نفس الكلام.</p>
+    </div>
+    <div id="platformGrid" class="pgrid"></div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <h2>إزاي تستخدم Edman؟</h2>
+    </div>
+    <div class="pgrid">
+      <div class="pcard"><span class="pico">1️⃣</span><span class="pname">اكتب موضوعك</span></div>
+      <div class="pcard"><span class="pico">2️⃣</span><span class="pname">اختار النوع (كتب/مقالات/فيديو)</span></div>
+      <div class="pcard"><span class="pico">3️⃣</span><span class="pname">افتح النتيجة واتعلّم</span></div>
+      <div class="pcard"><span class="pico">4️⃣</span><span class="pname">شارك لينك البحث مع غيرك</span></div>
+    </div>
+  </section>
+
+  <section class="dev-card" id="devCard">
+    <div class="dev-ava">E</div>
+    <div class="dev-txt">
+      <b>Edman — المطوّر</b>
+      <p>الموقع ده من تطوير Edman · تابع قناته على يوتيوب لكل جديد</p>
+    </div>
+    <a class="dev-yt" href="https://www.youtube.com/@Edman_haking-i4f" target="_blank" rel="noopener">▶️ قناة Edman على يوتيوب</a>
+  </section>
+
+  <footer class="foot">
+    <p><b>Edman</b> — مكتبة معرفة بتشتغل كلها جوّه المتصفح، من غير تسجيل.</p>
+    <p>النتايج بتيجي من مصادر مفتوحة (ويكيبيديا · Open Library · أرشيف الإنترنت · يوتيوب) وبتتحدّث لحظة البحث.</p>
+  </footer>
+</main>
+
+<div id="videoModal" class="modal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="player-shell" role="dialog" aria-modal="true">
+    <div class="player-top">
+      <h3 id="modalTitle">تشغيل</h3>
+      <button class="icon-btn" data-close type="button" aria-label="إغلاق">✕</button>
+    </div>
+    <div class="frame">
+      <iframe id="modalFrame" src="about:blank" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="origin"></iframe>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast" hidden></div>
+
+<script src="js/home.js?v=3"></script>
+<script src="js/edman-auth.js?v=1"></script>
+<script src="js/edman-public-v9.js?v=1"></script>
+<script>
+  document.getElementById('lockBtn').addEventListener('click', function () {
+    location.href = 'private.html';
+  });
+</script>
+</body>
+</html>
